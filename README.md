@@ -1,3 +1,6 @@
-YAML
+---
 theme: jekyll-theme-hacker
-# Polska-Horror-wiki
+---
+
+# Polska Horror Wiki
+Witamy na stronie poświęconej najmroczniejszym postaciom i historiom!
